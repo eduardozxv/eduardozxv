@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://eduardozxv.github.io/portfolio/"><img src="banner.svg" width="100%" alt="Portfólio de Eduardo Neves"></a>
+<a href="https://eduardozxv.github.io/Portifolio/"><img src="banner.svg" width="100%" alt="Portfólio de Eduardo Neves"></a>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Estudante+de+Engenharia+de+Software+%40+UCSAL;Foco+em+Java+%26+C%2B%2B;Apaixonado+por+Back-end+e+resolu%C3%A7%C3%A3o+de+problemas;Transformando+conhecimento+em+solu%C3%A7%C3%B5es" alt="Typing SVG"/>
