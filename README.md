@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Eduardo%20Neves&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%7C%20Software%20Engineering%20Student&descSize=18&descAlignY=60" alt="Banner"/>
+<a href="https://eduardozxv.github.io/portfolio/"><img src="banner.svg" width="100%" alt="Portfólio de Eduardo Neves"></a>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Estudante+de+Engenharia+de+Software+%40+UCSAL;Foco+em+Java+%26+C%2B%2B;Apaixonado+por+Back-end+e+resolu%C3%A7%C3%A3o+de+problemas;Transformando+conhecimento+em+solu%C3%A7%C3%B5es" alt="Typing SVG"/>
@@ -13,7 +13,6 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-<a href="https://eduardozxv.github.io/portfolio/"><img src="banner.svg" width="100%" alt="Portfólio de Eduardo Neves"></a>
 </div>
 
 ---
@@ -59,14 +58,28 @@ public class EduardoNeves {
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🐾 Clínica Veterinária</h3>
+      <h3>💰 <a href="https://github.com/eduardozxv/GERENCIADOR-DE-FINAN-AS">My Finance</a></h3>
+      <p>Controle de cartões, despesas e salário, com painel de gráficos.</p>
+      <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💈 <a href="https://github.com/eduardozxv/BarbeariaFofoCortes">Fofo Cortes</a></h3>
+      <p>Site para barbearia, com serviços, galeria e agendamento pelo WhatsApp.</p>
+      <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
+      <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
+      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🐾 <a href="https://github.com/eduardozxv/Sistema-Veterinario">Clínica Veterinária</a></h3>
       <p>Gerenciamento de animais, veterinários e consultas, com interface gráfica.</p>
       <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
       <img src="https://img.shields.io/badge/JavaFX-4B8BBE?style=flat-square"/>
       <img src="https://img.shields.io/badge/POO-555?style=flat-square"/>
     </td>
     <td width="50%" valign="top">
-      <h3>🏥 Sistema Hospitalar</h3>
+      <h3>🏥 <a href="https://github.com/eduardozxv/Sistema-Hospitalar">Sistema Hospitalar</a></h3>
       <p>Gerenciamento de pacientes, médicos e consultas.</p>
       <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
       <img src="https://img.shields.io/badge/POO-555?style=flat-square"/>
@@ -74,7 +87,7 @@ public class EduardoNeves {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎫 Chamados de TI</h3>
+      <h3>🎫 Chamados de TI (em desenvolvimento)</h3>
       <p>Abertura, consulta e gerenciamento de chamados técnicos.</p>
       <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
       <img src="https://img.shields.io/badge/POO-555?style=flat-square"/>
@@ -89,7 +102,7 @@ public class EduardoNeves {
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>💧 Monitoramento da Qualidade da Água</h3>
+      <h3>💧 <a href="https://github.com/eduardozxv/Sistema-de-Monitoramento-da-Qualidade-da-gua-">Monitoramento da Qualidade da Água</a></h3>
       <p>Monitoramento de variações de turbidez utilizando sensores.</p>
       <img src="https://img.shields.io/badge/Arduino-00979D?style=flat-square&logo=arduino&logoColor=white"/>
       <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
