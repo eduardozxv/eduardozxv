@@ -13,8 +13,7 @@
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-![Visitas](https://komarev.com/ghpvc/?username=SEU-USUARIO&label=Visitas&color=2c5364&style=flat-square)
-
+<a href="https://eduardozxv.github.io/portfolio/"><img src="banner.svg" width="100%" alt="Portfólio de Eduardo Neves"></a>
 </div>
 
 ---
