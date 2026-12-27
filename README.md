@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://eduardozxv.github.io/Portifolio/"><img src="banner.svg" width="100%" alt="Portfólio de Eduardo Neves"></a>
+<a href="https://eduardozxv.github.io/Portifolio/"><img src="og.png" width="100%" alt="Portfólio de Eduardo Neves"></a>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=Estudante+de+Engenharia+de+Software+%40+UCSAL;Foco+em+Java+%26+C%2B%2B;Apaixonado+por+Back-end+e+resolu%C3%A7%C3%A3o+de+problemas;Transformando+conhecimento+em+solu%C3%A7%C3%B5es" alt="Typing SVG"/>
@@ -22,7 +22,7 @@
 ```java
 public class EduardoNeves {
 
-    String  papel     = "Backend Developer em formação";
+    String  papel     = "Desenvolvedor Back-end em formação";
     String  graduacao = "Engenharia de Software — UCSAL (3º semestre)";
     String  formacao  = "Técnico em Informática";
     String[] foco     = {"Java", "C++", "POO", "Estruturas de Dados"};
@@ -87,13 +87,13 @@ public class EduardoNeves {
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🎫 Chamados de TI (em desenvolvimento)</h3>
+      <h3>🎫 <a href="https://github.com/eduardozxv/Sistema-de-Chamado-de-TI">Chamados de TI</a> (em desenvolvimento)</h3>
       <p>Abertura, consulta e gerenciamento de chamados técnicos.</p>
       <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white"/>
       <img src="https://img.shields.io/badge/POO-555?style=flat-square"/>
     </td>
     <td width="50%" valign="top">
-      <h3>🔧 Revisão Hyundai</h3>
+      <h3>🔧 <a href="https://github.com/eduardozxv/ProjetoHyundai">Revisão Hyundai</a></h3>
       <p>Consulta de revisões, valores e serviços de manutenção automotiva.</p>
       <img src="https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white"/>
       <img src="https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white"/>
